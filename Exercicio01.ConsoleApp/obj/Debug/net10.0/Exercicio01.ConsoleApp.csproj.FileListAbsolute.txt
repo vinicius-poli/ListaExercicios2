@@ -1,0 +1,14 @@
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\bin\Debug\net10.0\Exercicio01.ConsoleApp.exe
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\bin\Debug\net10.0\Exercicio01.ConsoleApp.deps.json
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\bin\Debug\net10.0\Exercicio01.ConsoleApp.runtimeconfig.json
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\bin\Debug\net10.0\Exercicio01.ConsoleApp.dll
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\bin\Debug\net10.0\Exercicio01.ConsoleApp.pdb
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\Exercicio01.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\Exercicio01.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\Exercicio01.ConsoleApp.AssemblyInfo.cs
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\Exercicio01.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\Exercicio01.ConsoleApp.dll
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\refint\Exercicio01.ConsoleApp.dll
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\Exercicio01.ConsoleApp.pdb
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\Exercicio01.ConsoleApp.genruntimeconfig.cache
+C:\Users\Vinícius\Documents\Academia do Programador\ListaExercicios2\Exercicio01.ConsoleApp\obj\Debug\net10.0\ref\Exercicio01.ConsoleApp.dll
